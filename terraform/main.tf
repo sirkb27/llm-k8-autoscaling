@@ -46,6 +46,9 @@ resource "kubernetes_deployment_v1" "ollama" {
     name      = "ollama"
     namespace = kubernetes_namespace_v1.ai.metadata[0].name
   }
+    lifecycle {
+    ignore_changes = [spec[0].replicas]
+  }
   spec {
     replicas = 1
     strategy {
