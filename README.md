@@ -1,4 +1,4 @@
-# AI Platform Lab: Autoscaling LLM Inference
+#  Autoscaling LLM Inference
 
 A local, free platform that runs a small language model on Kubernetes, monitors it and adds a second replica under load.
 
